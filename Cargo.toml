@@ -1,0 +1,48 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/tarvix-core",
+    "crates/tarvix-runtime",
+    "crates/tarvix-http",
+    "crates/tarvix-router",
+    "crates/tarvix-python",
+    "crates/tarvix-schema",
+    "crates/tarvix-validation",
+    "crates/tarvix-serialization",
+    "crates/tarvix-orm",
+    "crates/tarvix-database",
+    "crates/tarvix-migrations",
+    "crates/tarvix-auth",
+    "crates/tarvix-security",
+    "crates/tarvix-di",
+    "crates/tarvix-tasks",
+    "crates/tarvix-cache",
+    "crates/tarvix-admin",
+    "crates/tarvix-cli",
+    "crates/tarvix-macros",
+]
+
+[workspace.package]
+version = "0.1.0-alpha"
+edition = "2021"
+
+[profile.dev]
+incremental = true
+codegen-units = 8
+debug = 0
+opt-level = 0
+
+[profile.release]
+opt-level = 3
+codegen-units = 1
+lto = "fat"
+panic = "abort"
+strip = true
+
+[profile.release-fast]
+inherits = "release"
+opt-level = 3
+codegen-units = 8
+lto = false
+panic = "abort"
+strip = "symbols"

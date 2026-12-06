@@ -1,0 +1,12 @@
+/target
+**/*.pyc
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+node_modules/
+.next/
+*.egg-info/
+*.tarvos-manifest.json
+.DS_Store

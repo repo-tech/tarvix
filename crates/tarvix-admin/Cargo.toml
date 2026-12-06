@@ -1,0 +1,10 @@
+[package]
+name = "tarvix-admin"
+version = "0.1.0-alpha"
+description = "TARVIX admin panel backend"
+edition = "2021"
+
+[dependencies]
+tarvix-core = { path = "../tarvix-core" }
+tarvix-orm = { path = "../tarvix-orm" }
+tarvix-auth = { path = "../tarvix-auth" }

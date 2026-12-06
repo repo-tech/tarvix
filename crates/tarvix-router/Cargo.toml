@@ -1,0 +1,9 @@
+[package]
+name = "tarvix-router"
+version = "0.1.0-alpha"
+description = "TARVIX high-performance router"
+edition = "2021"
+
+[dependencies]
+tarvix-core = { path = "../tarvix-core" }
+tracing = "0.1"

@@ -1,0 +1,14 @@
+[package]
+name = "tarvix-core"
+version = "0.1.0-alpha"
+description = "TARVIX core types, traits, and error definitions"
+edition = "2021"
+
+[dependencies]
+thiserror = "2.0"
+anyhow = "1.0"
+async-trait = "0.1"
+serde = { version = "1.0", features = ["derive"] }
+tracing = "0.1"
+uuid = { version = "1.0", features = ["v4", "serde"] }
+bytes = "1.10"

@@ -1,0 +1,10 @@
+[package]
+name = "tarvix-tasks"
+version = "0.1.0-alpha"
+description = "TARVIX background task engine"
+edition = "2021"
+
+[dependencies]
+tarvix-core = { path = "../tarvix-core" }
+tarvix-runtime = { path = "../tarvix-runtime" }
+tarvix-database = { path = "../tarvix-database" }

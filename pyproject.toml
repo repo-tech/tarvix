@@ -1,0 +1,27 @@
+[build-system]
+requires = ["maturin>=1.0,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "tarvix"
+version = "0.1.0-alpha"
+description = "Rust-powered, Python-first web framework"
+readme = "README.md"
+authors = [{ name = "Tarvix Team" }]
+license = { text = "MIT" }
+requires-python = ">=3.9"
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Topic :: Software Development :: Libraries :: Application Frameworks",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Rust",
+    "Framework :: Tarvix",
+]
+
+[project.scripts]
+tarvix = "tarvix.cli:main"
+
+[tool.maturin]
+features = ["pyo3-extension-module"]

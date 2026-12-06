@@ -1,0 +1,8 @@
+[package]
+name = "tarvix-cache"
+version = "0.1.0-alpha"
+description = "TARVIX caching layer"
+edition = "2021"
+
+[dependencies]
+tarvix-core = { path = "../tarvix-core" }

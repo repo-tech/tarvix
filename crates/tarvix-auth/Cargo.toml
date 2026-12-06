@@ -1,0 +1,9 @@
+[package]
+name = "tarvix-auth"
+version = "0.1.0-alpha"
+description = "TARVIX authentication (JWT, sessions, guards)"
+edition = "2021"
+
+[dependencies]
+tarvix-core = { path = "../tarvix-core" }
+tarvix-security = { path = "../tarvix-security" }

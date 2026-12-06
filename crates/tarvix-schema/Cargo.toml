@@ -1,0 +1,11 @@
+[package]
+name = "tarvix-schema"
+version = "0.1.0-alpha"
+description = "TARVIX schema representation and compilation"
+edition = "2021"
+
+[dependencies]
+tarvix-core = { path = "../tarvix-core" }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+indexmap = { version = "2.0", features = ["serde"] }

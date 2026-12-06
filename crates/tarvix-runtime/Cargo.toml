@@ -1,0 +1,10 @@
+[package]
+name = "tarvix-runtime"
+version = "0.1.0-alpha"
+description = "TARVIX Tokio-based async runtime"
+edition = "2021"
+
+[dependencies]
+tarvix-core = { path = "../tarvix-core" }
+tokio = { version = "1.54", features = ["full"] }
+tracing = "0.1"

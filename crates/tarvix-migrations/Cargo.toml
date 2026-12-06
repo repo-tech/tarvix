@@ -1,0 +1,10 @@
+[package]
+name = "tarvix-migrations"
+version = "0.1.0-alpha"
+description = "TARVIX migration engine"
+edition = "2021"
+
+[dependencies]
+tarvix-core = { path = "../tarvix-core" }
+tarvix-orm = { path = "../tarvix-orm" }
+tarvix-database = { path = "../tarvix-database" }
